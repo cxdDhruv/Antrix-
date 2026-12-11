@@ -5,20 +5,12 @@ import { Reveal } from "@/components/ui/Reveal";
 
 const tiles = [
   {
-    tag: "Flagship product",
+    tag: "Machine vision · Powered by AWM",
     name: "Antrix Measure",
-    line: "Automated diamond measurement. ±0.01mm. Zero human error.",
+    line: "Automated diamond measurement. ±0.01mm. Sub-pixel edge engine inside.",
     href: "/antrix-measure",
     img: "/images/measure-product.png",
     light: true,
-  },
-  {
-    tag: "Measurement engine",
-    name: "Antrix AWM",
-    line: "Sub-pixel edge localization. Accurate where others fail.",
-    href: "/antrix-awm",
-    img: "/images/awm/logo.png",
-    light: false,
   },
 ];
 
@@ -28,23 +20,23 @@ export function Products() {
       <div className="max-w-content mx-auto px-md md:px-xl">
         <Reveal className="text-center">
           <h2 className="text-[40px] md:text-[80px] font-semibold tracking-tightest leading-[1]">
-            Precision, packaged.
+            Built to perform.
           </h2>
         </Reveal>
 
-        <div className="mt-xl grid grid-cols-1 lg:grid-cols-2 gap-md">
+        <div className="mt-xl grid grid-cols-1 gap-md max-w-[900px] mx-auto">
           {tiles.map((t, i) => (
             <Reveal key={t.name} delay={i * 0.1}>
               <div
                 className={`group relative overflow-hidden rounded-[32px] min-h-[600px] md:min-h-[720px] flex flex-col items-center pt-xl px-md text-center ${
                   t.light
                     ? "bg-[#eceeec] text-black"
-                    : "bg-[#0d0d0d] text-white border border-white/10"
+                    : "bg-black text-white border border-white/10 hover:border-brand/50 transition-colors duration-500"
                 }`}
               >
                 <p
                   className={`text-[13px] font-semibold uppercase tracking-[0.14em] ${
-                    t.light ? "text-black/50" : "text-white/50"
+                    t.light ? "text-black/50" : "text-brand"
                   }`}
                 >
                   {t.tag}
@@ -63,7 +55,7 @@ export function Products() {
                   <Link
                     href={t.href}
                     className={`rounded-full px-[22px] py-[10px] text-[15px] font-medium transition-transform duration-300 hover:scale-[1.04] ${
-                      t.light ? "bg-black text-white" : "bg-white text-black"
+                      t.light ? "bg-black text-white" : "bg-brand text-white"
                     }`}
                   >
                     Learn more
@@ -81,8 +73,8 @@ export function Products() {
                     alt={t.name}
                     fill
                     sizes="(max-width: 1024px) 100vw, 640px"
-                    className={`object-contain object-bottom transition-transform duration-[900ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.05] ${
-                      t.light ? "" : "p-xl"
+                    className={`transition-transform duration-[900ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.05] ${
+                      t.light ? "object-contain object-bottom" : "object-cover object-[50%_56%]"
                     }`}
                   />
                 </div>

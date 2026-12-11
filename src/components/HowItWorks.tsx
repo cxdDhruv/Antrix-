@@ -52,7 +52,7 @@ export function HowItWorks({
     <section className="bg-[#f5f5f7] text-black py-2xl md:py-3xl">
       <div className="max-w-content mx-auto px-md md:px-xl">
         <Reveal>
-          <p className="text-[15px] md:text-[17px] font-semibold text-black/50">
+          <p className="text-[15px] md:text-[17px] font-semibold text-brand">
             {eyebrow}
           </p>
           <h2 className="mt-xs text-[40px] md:text-[80px] font-semibold tracking-tightest leading-[1]">
@@ -66,7 +66,7 @@ export function HowItWorks({
           <div className="absolute left-0 right-0 top-0 h-[2px] bg-black/10" />
           <motion.div
             style={{ scaleX: lineScale }}
-            className="absolute left-0 right-0 top-0 h-[2px] origin-left bg-black"
+            className="absolute left-0 right-0 top-0 h-[2px] origin-left bg-brand"
           />
           <div className={`grid grid-cols-1 ${cols} gap-xl pt-lg`}>
             {steps.map((s, i) => (

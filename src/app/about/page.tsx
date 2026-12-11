@@ -13,9 +13,9 @@ import {
 } from "@/components/ui/kit";
 
 export const metadata: Metadata = {
-  title: "About Antrix | Precision Machine Vision & Mechatronics",
+  title: "About Antrix | Robotics, UAV & Machine Vision",
   description:
-    "Antrix builds machine vision and mechatronics systems that give industries the ability to see, measure, and act with a level of precision no human process can consistently deliver.",
+    "Antrix builds robotics, unmanned systems and machine vision: machines that see, decide and act with precision no human process can sustain.",
 };
 
 const beliefs = [
@@ -28,14 +28,14 @@ const builds = [
   {
     tag: "Products",
     title: "Packaged precision.",
-    body: "Systems built for specific industry problems, ready to deploy. Antrix Measure is our flagship: automated diamond measurement at ±0.01mm.",
+    body: "Systems built for hard problems, ready to deploy. Antrix Measure, our flagship, brings ±0.01mm machine vision to diamonds.",
     href: "/antrix-measure",
     cta: "Explore Antrix Measure",
   },
   {
     tag: "Custom Solutions",
     title: "Built from the ground up.",
-    body: "Measurement, inspection, sorting or automation problems that off-the-shelf tools can't solve. Machine vision. Mechatronics. Any industry.",
+    body: "Robotics, UAV, inspection and automation problems that off-the-shelf tools can't solve. Any industry.",
     href: "/solutions",
     cta: "See solutions",
   },
@@ -48,14 +48,14 @@ export default function AboutPage() {
 
       <PageHero
         eyebrow="About Antrix"
-        lines={["We make precision", "inevitable."]}
+        lines={["Machines that", "see and act."]}
         sub="Most industries still rely on human judgment for tasks that demand precision humans were never built to sustain. Antrix exists to close that gap."
       />
 
       <Section className="!pt-0">
         <ScrollWords
           eyebrow="Mission"
-          text="We build machine vision and mechatronics systems that let industries see, measure and act with a precision no human process can consistently deliver. Not approximately. Not close enough. Exact."
+          text="We build robotics, unmanned systems and machine vision that see, decide and act with a precision no human process can consistently deliver. In the air, on the line, in the field. Not approximately. Exact."
         />
       </Section>
 
@@ -110,7 +110,7 @@ export default function AboutPage() {
 
       <Section>
         <Reveal className="text-center">
-          <p className="text-[15px] md:text-[17px] font-semibold text-text-secondary">
+          <p className="text-[15px] md:text-[17px] font-semibold text-brand">
             Vision
           </p>
           <h2 className="mt-sm mx-auto max-w-[1100px] text-[36px] md:text-[72px] font-semibold tracking-tightest leading-[1.05]">
@@ -148,7 +148,7 @@ export default function AboutPage() {
         lines={["Based in Surat.", "Building for the world."]}
         sub="Whether you need a product or a fully custom system, let's talk."
         primary={{ href: "/#contact", label: "Work with us" }}
-        secondary={{ href: "/antrix-measure", label: "See our products" }}
+        secondary={{ href: "/antrix-measure", label: "See Antrix Measure" }}
       />
       <Footer />
     </main>

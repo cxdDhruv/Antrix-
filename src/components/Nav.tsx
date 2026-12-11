@@ -8,7 +8,6 @@ import { AnimatePresence, motion } from "framer-motion";
 
 const links = [
   { href: "/antrix-measure", label: "Antrix Measure" },
-  { href: "/antrix-awm", label: "Antrix AWM" },
   { href: "/solutions", label: "Solutions" },
   { href: "/about", label: "About" },
   { href: "/#contact", label: "Contact" },
@@ -55,7 +54,7 @@ export function Nav() {
 
         <Link
           href="/#contact"
-          className="hidden md:inline-block rounded-full bg-white px-[16px] py-[6px] text-[13px] font-medium text-black transition-transform duration-300 hover:scale-[1.05]"
+          className="hidden md:inline-block rounded-full bg-brand px-[16px] py-[6px] text-[13px] font-medium text-white transition-transform duration-300 hover:scale-[1.05]"
         >
           Request a demo
         </Link>

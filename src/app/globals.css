@@ -280,3 +280,6 @@ body {
     }
   }
 }
+
+/* ---- Brand ---- */
+::selection { background: #e10613; color: #fff; }

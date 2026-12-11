@@ -2,10 +2,9 @@ import { CountUp } from "@/components/ui/CountUp";
 import { Reveal } from "@/components/ui/Reveal";
 
 const stats = [
-  { to: 0.01, decimals: 2, prefix: "±", suffix: "mm", label: "Measurement accuracy" },
   { to: 9, decimals: 0, prefix: "", suffix: "", label: "Diamond cut types" },
-  { to: 8, decimals: 0, prefix: "", suffix: "", label: "Edge detectors benchmarked" },
-  { to: 0.26, decimals: 2, prefix: "", suffix: "px", label: "Best-case edge uncertainty" },
+  { to: 0.01, decimals: 2, prefix: "±", suffix: "mm", label: "Measure accuracy" },
+  { to: 0.26, decimals: 2, prefix: "", suffix: "px", label: "AWM edge uncertainty" },
 ];
 
 export function Stats() {

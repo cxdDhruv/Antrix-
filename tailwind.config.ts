@@ -16,6 +16,7 @@ const config: Config = {
         "text-secondary": "#A0A0A0",
         "text-muted": "#555555",
         accent: "#FFFFFF",
+        brand: "#E10613",
         "accent-subtle": "#222222",
         border: "#2A2A2A",
         grid: "#1E1E1E",
@@ -23,6 +24,7 @@ const config: Config = {
       fontFamily: {
         sans: ["var(--font-inter)", "sans-serif"],
         mono: ["var(--font-jetbrains-mono)", "monospace"],
+        display: ["var(--font-display)", "sans-serif"],
       },
       spacing: {
         xs: "8px",

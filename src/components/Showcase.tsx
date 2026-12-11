@@ -280,7 +280,7 @@ export function Showcase() {
   return (
     <section className="bg-black py-2xl md:py-3xl">
       <div className="max-w-content mx-auto px-md md:px-xl">
-        <p className="text-[15px] md:text-[17px] font-semibold text-text-secondary">
+        <p className="text-[15px] md:text-[17px] font-semibold text-brand">
           Antrix Measure
         </p>
         <h2 className="mt-xs text-[40px] md:text-[80px] font-semibold tracking-tightest leading-[1] max-w-[900px]">

@@ -56,17 +56,17 @@ const pillars = [
   },
   {
     icon: Bot,
-    tag: "Robotics",
+    tag: "Robotics & UAV",
     title: "Motion with intelligence.",
-    body: "Robotic systems that combine mechanical precision with machine intelligence, performing repeatable tasks human operators cannot maintain at scale.",
+    body: "Unmanned aerial platforms and robotic systems that combine mechanical precision with machine intelligence, from heavy-lift FPV to vision-guided automation.",
     applications: [
-      "Pick & Place Systems",
+      "FPV & Heavy-Lift UAV Platforms",
+      "Anti-Jamming Systems",
+      "Payload Integration",
       "Vision-Guided Robots",
-      "Cobot Integration",
       "Autonomous Guided Vehicles",
+      "Pick & Place Systems",
       "Sorting & Bin-Picking",
-      "Assembly Automation",
-      "Custom End Effectors",
       "Multi-Axis Motion",
     ],
   },
@@ -100,13 +100,15 @@ const audience = [
 ];
 
 const industries = [
+  "Defence & Security",
+  "Aerospace & UAV",
   "Diamond Processing",
   "Jewelry Manufacturing",
   "Automotive",
   "Pharmaceuticals",
   "Electronics Assembly",
   "Food & Beverage",
-  "Aerospace",
+  "Robotics & Automation",
   "Textile",
   "Industrial Automation",
   "Gemology Labs",
@@ -198,7 +200,7 @@ export default function SolutionsPage() {
         lines={["Need precision", "engineering?"]}
         sub="Tell us what you're trying to solve. We'll tell you exactly how we'd build it."
         primary={{ href: "/#contact", label: "Start a conversation" }}
-        secondary={{ href: "/antrix-measure", label: "See our products" }}
+        secondary={{ href: "/antrix-measure", label: "See Antrix Measure" }}
       />
       <Footer />
     </main>

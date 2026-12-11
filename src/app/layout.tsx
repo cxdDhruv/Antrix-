@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import { Inter, JetBrains_Mono, Orbitron } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({
@@ -14,12 +14,20 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const orbitron = Orbitron({
+  subsets: ["latin"],
+  weight: ["500", "700", "900"],
+  variable: "--font-display",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://antrix.solution"),
-  title: "Antrix",
+  title: "Antrix | Robotics, UAV & Machine Vision | Antrix Measure",
   description:
-    "Antrix builds precision machine vision and mechatronics systems for industries that cannot afford to be wrong. Products and custom solutions. India and global markets.",
+    "Antrix builds robotics, unmanned systems and machine vision. Flagship: Antrix Measure, automated diamond measurement with ±0.01mm accuracy.",
   keywords: [
+    "robotics",
     "machine vision",
     "mechatronics",
     "precision measurement",
@@ -28,10 +36,10 @@ export const metadata: Metadata = {
     "Antrix Measure",
   ],
   openGraph: {
-    title: "Antrix | Machine Vision & Mechatronics | Built for What's Next",
+    title: "Antrix | Robotics, UAV & Machine Vision",
     description:
-      "Antrix builds precision machine vision and mechatronics systems for industries that cannot afford to be wrong.",
-    images: ["/images/logo.png"],
+      "Antrix builds robotics, unmanned systems and machine vision. Flagship: Antrix Measure, ±0.01mm diamond measurement.",
+    images: ["/images/measure-product.png"],
     type: "website",
   },
   icons: {
@@ -47,7 +55,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <body
-        className={`${inter.variable} ${jetbrainsMono.variable} antialiased bg-bg-primary text-text-primary font-sans`}
+        className={`${inter.variable} ${jetbrainsMono.variable} ${orbitron.variable} antialiased bg-bg-primary text-text-primary font-sans`}
       >
         {children}
       </body>

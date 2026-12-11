@@ -1,9 +1,9 @@
 import { Nav } from "@/components/Nav";
-import { Hero } from "@/components/Hero";
+import { MeasureHero } from "@/components/MeasureHero";
+import { ArrowLink, PillLink } from "@/components/ui/kit";
 import { Stats } from "@/components/Stats";
 import { About } from "@/components/About";
 import { Products } from "@/components/Products";
-import { Showcase } from "@/components/Showcase";
 import { Capabilities } from "@/components/Capabilities";
 import { Industries } from "@/components/Industries";
 import { HowItWorks } from "@/components/HowItWorks";
@@ -16,11 +16,17 @@ export default function Home() {
   return (
     <main>
       <Nav />
-      <Hero />
+      <MeasureHero
+        ctas={
+          <>
+            <PillLink href="/antrix-measure">Explore Antrix Measure</PillLink>
+            <ArrowLink href="/#contact">Request a demo</ArrowLink>
+          </>
+        }
+      />
       <Stats />
       <About />
       <Products />
-      <Showcase />
       <Capabilities />
       <Industries />
       <HowItWorks />

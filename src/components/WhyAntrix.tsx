@@ -8,11 +8,11 @@ const points = [
   },
   {
     title: "Hardware + software, together.",
-    body: "Optics, mechanics, electronics and software engineered as one unit.",
+    body: "Airframes, optics, RF, electronics and software engineered as one unit.",
   },
   {
     title: "Built for real environments.",
-    body: "Real lighting, real vibration, real operators. Not lab conditions.",
+    body: "Real jamming, real payloads, real vibration. Not lab conditions.",
   },
   {
     title: "India-made. World-class.",
@@ -26,7 +26,7 @@ export function WhyAntrix() {
     <section className="bg-black py-2xl md:py-3xl">
       <div className="max-w-content mx-auto px-md md:px-xl">
         <Reveal>
-          <p className="text-[15px] md:text-[17px] font-semibold text-text-secondary">
+          <p className="text-[15px] md:text-[17px] font-semibold text-brand">
             Why Antrix
           </p>
           <h2 className="mt-xs text-[40px] md:text-[80px] font-semibold tracking-tightest leading-[1]">

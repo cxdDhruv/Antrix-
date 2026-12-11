@@ -1,16 +1,16 @@
 import { Reveal } from "@/components/ui/Reveal";
 
 const industries = [
+  "Defence & Security",
+  "Aerospace & UAV",
+  "Robotics & Automation",
   "Diamond Processing",
-  "Jewelry Manufacturing",
-  "Automotive",
-  "Pharmaceuticals",
   "Electronics Assembly",
-  "Food & Beverage",
-  "Aerospace",
-  "Textile",
-  "Industrial Automation",
-  "Gemology Labs",
+  "Surveillance",
+  "Automotive",
+  "Industrial Inspection",
+  "Pharmaceuticals",
+  "Research Labs",
 ];
 
 export function Row({ items, outline }: { items: string[]; outline?: boolean }) {
@@ -41,7 +41,7 @@ export function Industries() {
     <section className="bg-black py-2xl md:py-3xl overflow-hidden">
       <div className="max-w-content mx-auto px-md md:px-xl">
         <Reveal>
-          <p className="text-[15px] md:text-[17px] font-semibold text-text-secondary">
+          <p className="text-[15px] md:text-[17px] font-semibold text-brand">
             Who we serve
           </p>
           <h2 className="mt-xs text-[40px] md:text-[80px] font-semibold tracking-tightest leading-[1]">
@@ -50,8 +50,8 @@ export function Industries() {
             <span className="text-white/40">Any problem.</span>
           </h2>
           <p className="mt-lg max-w-[620px] text-[17px] md:text-[19px] leading-[1.6] text-text-secondary">
-            If your process involves measurement, inspection, sorting or
-            automation of physical objects, Antrix can engineer the solution.
+            From contested airspace to the factory floor: if the job needs a
+            machine that can see, fly, measure or move, Antrix can engineer it.
           </p>
         </Reveal>
       </div>

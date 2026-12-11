@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowLink, PageHero, PillLink, ease } from "@/components/ui/kit";
+import { ease } from "@/components/ui/kit";
 
 // Synthetic camera patch: a slanted, blurred edge sampled on a pixel grid.
 const COLS = 16;
@@ -37,7 +37,7 @@ const samples = Array.from({ length: 11 }, (_, i) => {
   return { x: PX + t * PW, y: PY + PH - PH * sigmoid((t - SUBPIXEL) * 14) };
 });
 
-function EdgeViz() {
+export function EdgeViz() {
   const yTop = GY;
   const yBot = GY + ROWS * CELL;
   return (
@@ -61,7 +61,7 @@ function EdgeViz() {
         y1={yTop}
         x2={edgeX(yBot)}
         y2={yBot}
-        stroke="white"
+        stroke="#E10613"
         strokeWidth={3}
         initial={{ pathLength: 0 }}
         animate={{ pathLength: 1 }}
@@ -76,8 +76,8 @@ function EdgeViz() {
         }}
         transition={{ duration: 6, repeat: Infinity, ease: "easeInOut", delay: 2.4 }}
       >
-        <circle r={20} fill="none" stroke="white" strokeWidth={2} />
-        <path d="M-32 0 H-10 M10 0 H32 M0 -32 V-10 M0 10 V32" stroke="white" strokeWidth={2} />
+        <circle r={20} fill="none" stroke="#E10613" strokeWidth={2} />
+        <path d="M-32 0 H-10 M10 0 H32 M0 -32 V-10 M0 10 V32" stroke="#E10613" strokeWidth={2} />
       </motion.g>
 
       {/* profile graph */}
@@ -132,23 +132,5 @@ function EdgeViz() {
         </text>
       </motion.g>
     </svg>
-  );
-}
-
-export function AwmHero() {
-  return (
-    <PageHero
-      eyebrow="Antrix AWM"
-      lines={["Sub-pixel accuracy.", "Proven."]}
-      sub="Our proprietary edge localization engine, benchmarked against eight established methods and built to stay accurate where classical methods fail."
-      ctas={
-        <>
-          <PillLink href="/#contact">Talk to us</PillLink>
-          <ArrowLink href="#specifications">View the numbers</ArrowLink>
-        </>
-      }
-      mediaClass="bg-[#0b0b0b] border border-white/10"
-      media={<EdgeViz />}
-    />
   );
 }

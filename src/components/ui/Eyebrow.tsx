@@ -7,7 +7,7 @@ export function Eyebrow({
 }) {
   return (
     <p
-      className={`text-[15px] md:text-[17px] font-semibold text-text-secondary mb-sm ${className}`}
+      className={`text-[15px] md:text-[17px] font-semibold text-brand mb-sm ${className}`}
     >
       {children}
     </p>

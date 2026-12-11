@@ -6,15 +6,14 @@ const columns = [
     title: "Products",
     links: [
       { label: "Antrix Measure", href: "/antrix-measure" },
-      { label: "Antrix AWM", href: "/antrix-awm" },
     ],
   },
   {
     title: "Solutions",
     links: [
-      { label: "Computer Vision", href: "/solutions" },
+      { label: "Robotics & UAV", href: "/solutions" },
+      { label: "Machine Vision", href: "/solutions" },
       { label: "Mechatronics", href: "/solutions" },
-      { label: "Robotics", href: "/solutions" },
     ],
   },
   {
@@ -37,8 +36,8 @@ export function Footer() {
               <span className="text-[16px] font-semibold tracking-[0.2em]">ANTRIX</span>
             </div>
             <p className="mt-md max-w-[320px] text-[14px] leading-[1.6] text-white/50">
-              Precision machine vision and mechatronics. Built for what&apos;s
-              next.
+              Robotics, unmanned systems and machine vision.
+              Home of Antrix Measure.
             </p>
           </div>
 

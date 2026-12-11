@@ -2,7 +2,6 @@
 
 // Shared building blocks for the Apple-style pages.
 import { useRef, type ReactNode } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import {
   motion,
@@ -61,9 +60,7 @@ export function Heading({
     <Reveal className={center ? "text-center" : ""}>
       {eyebrow && (
         <p
-          className={`text-[15px] md:text-[17px] font-semibold ${
-            tone === "light" ? "text-black/50" : "text-text-secondary"
-          }`}
+          className="text-[15px] md:text-[17px] font-semibold text-brand"
         >
           {eyebrow}
         </p>
@@ -103,7 +100,7 @@ export function PillLink({
     <Link
       href={href}
       className={`rounded-full px-[26px] py-[12px] text-[15px] md:text-[17px] font-medium transition-transform duration-300 hover:scale-[1.04] ${
-        tone === "light" ? "bg-black text-white" : "bg-white text-black"
+        tone === "light" ? "bg-black text-white" : "bg-brand text-white"
       }`}
     >
       {children}
@@ -158,14 +155,14 @@ export function PageHero({
     >
       <div
         aria-hidden
-        className="pointer-events-none absolute left-1/2 top-[-200px] -translate-x-1/2 w-[1400px] h-[900px] bg-[radial-gradient(closest-side,rgba(255,255,255,0.13),transparent)]"
+        className="pointer-events-none absolute left-1/2 top-[-200px] -translate-x-1/2 w-[1400px] h-[900px] bg-[radial-gradient(closest-side,rgba(225,6,19,0.24),transparent)]"
       />
       <div className="relative max-w-content mx-auto px-md md:px-xl text-center">
         <motion.p
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease }}
-          className="text-[15px] md:text-[19px] font-semibold text-text-secondary"
+          className="text-[15px] md:text-[19px] font-semibold text-brand"
         >
           {eyebrow}
         </motion.p>
@@ -251,7 +248,7 @@ export function ScrollWords({ text, eyebrow }: { text: string; eyebrow?: string 
   return (
     <div className="max-w-[1100px]">
       {eyebrow && (
-        <p className="text-[15px] md:text-[17px] font-semibold text-text-secondary mb-md">
+        <p className="text-[15px] md:text-[17px] font-semibold text-brand mb-md">
           {eyebrow}
         </p>
       )}
@@ -383,43 +380,5 @@ export function Tile({
         </p>
       </div>
     </Reveal>
-  );
-}
-
-export function Mentors({
-  title,
-  body,
-  people,
-}: {
-  title: string;
-  body: string;
-  people: { photo: string; name: string; title: string; college: string }[];
-}) {
-  return (
-    <Section tone="light">
-      <Heading eyebrow="Special thanks" title={title} tone="light" center>
-        {body}
-      </Heading>
-      <div className="mt-xl flex flex-wrap justify-center gap-md">
-        {people.map((m, i) => (
-          <Reveal key={m.name} delay={0.1 + i * 0.1}>
-            <div className="group w-[300px] rounded-[28px] bg-white p-lg text-center transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_30px_60px_-30px_rgba(0,0,0,0.25)]">
-              <div className="mx-auto h-32 w-32 overflow-hidden rounded-full">
-                <Image
-                  src={m.photo}
-                  alt={m.name}
-                  width={160}
-                  height={160}
-                  className="h-full w-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105"
-                />
-              </div>
-              <h3 className="mt-md text-[20px] font-semibold tracking-tighter">{m.name}</h3>
-              <p className="mt-1 text-[14px] text-black/60">{m.title}</p>
-              <p className="text-[14px] text-black/60">{m.college}</p>
-            </div>
-          </Reveal>
-        ))}
-      </div>
-    </Section>
   );
 }

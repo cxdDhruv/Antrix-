@@ -17,7 +17,7 @@ export function CtaBanner({
     <section className="relative overflow-hidden bg-black py-2xl md:py-3xl">
       <div
         aria-hidden
-        className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[1100px] h-[600px] bg-[radial-gradient(closest-side,rgba(255,255,255,0.12),transparent)]"
+        className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[1100px] h-[600px] bg-[radial-gradient(closest-side,rgba(225,6,19,0.24),transparent)]"
       />
       <Reveal className="relative max-w-content mx-auto px-md md:px-xl text-center">
         <h2 className="text-[48px] md:text-[112px] font-semibold tracking-tightest leading-[0.95] bg-gradient-to-b from-white to-white/45 bg-clip-text text-transparent">
@@ -31,7 +31,7 @@ export function CtaBanner({
         <div className="mt-xl flex flex-wrap items-center justify-center gap-x-lg gap-y-md">
           <Link
             href={primary.href}
-            className="rounded-full bg-white px-[30px] py-[14px] text-[17px] font-medium text-black transition-transform duration-300 hover:scale-[1.04]"
+            className="rounded-full bg-brand px-[30px] py-[14px] text-[17px] font-medium text-white transition-transform duration-300 hover:scale-[1.04]"
           >
             {primary.label}
           </Link>
